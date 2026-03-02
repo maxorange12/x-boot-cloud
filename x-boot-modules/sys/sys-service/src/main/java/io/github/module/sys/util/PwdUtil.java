@@ -17,10 +17,10 @@ public class PwdUtil {
         }
 
         // 第一步: 2次MD5, 这一步可以放前端完成
-//        String step1 = SecureUtil.md5(SecureUtil.md5(str));
+        String step1 = SecureUtil.md5(SecureUtil.md5(str));
 
         // 第二步: 拼接salt
-        String step2 = salt + str + salt;
+        String step2 = salt + step1 + salt;
 
         // 第三步: SHA256
         return SecureUtil.sha256(step2);

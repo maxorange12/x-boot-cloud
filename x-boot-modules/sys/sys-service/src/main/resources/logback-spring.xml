@@ -11,7 +11,7 @@
     <!-- 常量-项目名称 -->
     <property name="APP_NAME" value="${spring.application.name}"/>
     <!-- 常量-日志文件存储路径 -->
-    <property name="LOG_HOME" value="/ufs/logs/${APP_NAME}"/>
+    <property name="LOG_HOME" value="./logs/${APP_NAME}"/>
     <!-- 常量-日志文件保留天数 -->
     <property name="LOG_MAX_HISTORY" value="30"/>
     <!-- 常量-日志文件最大占用 -->

@@ -18,6 +18,6 @@ public final class ApiPrefixConstant {
     /**
      * 统一版本号
      */
-    public static final String VERSION = "/v1";
+    public static final String VERSION = "/v1/api/v1";
 
 }
